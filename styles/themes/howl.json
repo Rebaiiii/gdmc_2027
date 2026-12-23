@@ -1,0 +1,17 @@
+{
+  "theme": "howl",
+  "provisional": true,
+  "tokens": "tokens/howl.json",
+  "shape": {
+    "walls": "timber",
+    "base": {
+      "type": "plinth"
+    },
+    "roof": {
+      "type": "gable",
+      "pitch": 1,
+      "overhang": 0,
+      "parapet": 0
+    }
+  }
+}

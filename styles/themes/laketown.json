@@ -1,0 +1,17 @@
+{
+  "theme": "laketown",
+  "provisional": true,
+  "tokens": "tokens/laketown.json",
+  "shape": {
+    "walls": "timber",
+    "base": {
+      "type": "plinth"
+    },
+    "roof": {
+      "type": "gable",
+      "pitch": 1,
+      "overhang": 0,
+      "parapet": 0
+    }
+  }
+}

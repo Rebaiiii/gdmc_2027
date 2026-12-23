@@ -1,0 +1,17 @@
+{
+  "theme": "elsa",
+  "provisional": true,
+  "tokens": "tokens/elsa.json",
+  "shape": {
+    "walls": "solid",
+    "base": {
+      "type": "plinth"
+    },
+    "roof": {
+      "type": "gable",
+      "pitch": 2,
+      "overhang": 0,
+      "parapet": 0
+    }
+  }
+}

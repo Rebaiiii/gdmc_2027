@@ -1,0 +1,17 @@
+{
+  "theme": "radiator",
+  "provisional": true,
+  "tokens": "tokens/radiator.json",
+  "shape": {
+    "walls": "solid",
+    "base": {
+      "type": "plinth"
+    },
+    "roof": {
+      "type": "flat",
+      "pitch": 1,
+      "overhang": 0,
+      "parapet": 1
+    }
+  }
+}
