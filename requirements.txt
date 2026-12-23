@@ -1,0 +1,3 @@
+# Client: Minecraft world access and optional isometric previews
+gdpc
+Pillow

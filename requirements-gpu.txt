@@ -1,0 +1,2 @@
+# Inference server only (Linux L40S)
+vllm
