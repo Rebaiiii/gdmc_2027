@@ -1,0 +1,2677 @@
+{
+  "settlement_id": "settlement_001",
+  "version": 3,
+  "status": "approved",
+  "coordinates": "absolute XYZ, origin = minimum XZ at floor block, size = width height depth",
+  "name": "Temperate Commons",
+  "population": 36,
+  "biome": "temperate",
+  "theme": "Howl's Moving Castle",
+  "global_architecture": {
+    "theme": "howl",
+    "shape": {
+      "walls": "timber",
+      "base": {
+        "type": "plinth"
+      },
+      "roof": {
+        "type": "gable",
+        "pitch": 1,
+        "overhang": 0,
+        "parapet": 0
+      }
+    },
+    "roles": {
+      "stone_rough": {
+        "full": "minecraft:cobblestone"
+      },
+      "stone_trim": {
+        "full": "minecraft:bricks"
+      },
+      "stone_dressed": {
+        "full": "minecraft:bricks"
+      },
+      "frame": {
+        "log": "minecraft:oak_log"
+      },
+      "frame_light": {
+        "log": "minecraft:stripped_oak_log"
+      },
+      "floor": {
+        "full": "minecraft:oak_planks"
+      },
+      "infill": {
+        "full": "minecraft:white_terracotta"
+      },
+      "window": {
+        "pane": "minecraft:glass_pane"
+      },
+      "joinery": {
+        "full": "minecraft:oak_planks",
+        "door": "minecraft:oak_door",
+        "stairs": "minecraft:oak_stairs"
+      },
+      "roof": {
+        "full": "minecraft:bricks",
+        "stairs": "minecraft:brick_stairs",
+        "slab": "minecraft:brick_slab"
+      }
+    },
+    "provisional": true,
+    "source": "nao_rules"
+  },
+  "terrain": {
+    "biome_counts": {
+      "temperate": 5760
+    },
+    "surface_range": [
+      64,
+      66
+    ],
+    "water_cells": 288,
+    "usable_cells": 5760,
+    "theme": "temperate",
+    "source": "json",
+    "strategy": "compact",
+    "resources": {}
+  },
+  "identity": {
+    "name": "Temperate Commons",
+    "reference": "Howl's Moving Castle",
+    "style": "Asymmetric gables, copper vents and garden courtyards",
+    "program": [
+      "Clockwork hall",
+      "Bakery",
+      "Tinker workshop",
+      "Herb garden",
+      "Gabled cottage",
+      "Mill house",
+      "Gabled cottage",
+      "Mill house",
+      "Gabled cottage",
+      "Mill house",
+      "Gabled cottage",
+      "Mill house",
+      "Gabled cottage"
+    ]
+  },
+  "buildings": [
+    {
+      "type": "Clockwork hall",
+      "district": "civic",
+      "purpose": "Host public gatherings",
+      "floors": 2,
+      "size": [
+        15,
+        16,
+        11
+      ],
+      "id": "B001",
+      "origin": [
+        141,
+        66,
+        -51
+      ],
+      "foundation": "plinth",
+      "max_corner": [
+        155,
+        81,
+        -41
+      ],
+      "facing": "north",
+      "entrance": [
+        148,
+        66,
+        -51
+      ],
+      "access": [
+        148,
+        66,
+        -52
+      ],
+      "area": 165,
+      "architecture": {
+        "name": "b001",
+        "purpose": "Clockwork hall - Host public gatherings",
+        "size": {
+          "width": 15,
+          "depth": 11
+        },
+        "floors": [
+          {
+            "rooms": [
+              "meeting hall"
+            ],
+            "height": 4
+          },
+          {
+            "rooms": [
+              "council room",
+              "clock room"
+            ],
+            "height": 3
+          }
+        ],
+        "door": {
+          "wall": "north",
+          "position": 7
+        },
+        "windows": [
+          {
+            "wall": "north",
+            "floor": 1,
+            "position": 2
+          },
+          {
+            "wall": "north",
+            "floor": 1,
+            "position": 5
+          },
+          {
+            "wall": "north",
+            "floor": 1,
+            "position": 9
+          },
+          {
+            "wall": "south",
+            "floor": 1,
+            "position": 3
+          },
+          {
+            "wall": "south",
+            "floor": 1,
+            "position": 7
+          },
+          {
+            "wall": "south",
+            "floor": 1,
+            "position": 10
+          },
+          {
+            "wall": "east",
+            "floor": 1,
+            "position": 2
+          },
+          {
+            "wall": "east",
+            "floor": 1,
+            "position": 5
+          },
+          {
+            "wall": "west",
+            "floor": 1,
+            "position": 2
+          },
+          {
+            "wall": "west",
+            "floor": 1,
+            "position": 5
+          },
+          {
+            "wall": "north",
+            "floor": 2,
+            "position": 3
+          },
+          {
+            "wall": "north",
+            "floor": 2,
+            "position": 7
+          },
+          {
+            "wall": "north",
+            "floor": 2,
+            "position": 10
+          },
+          {
+            "wall": "south",
+            "floor": 2,
+            "position": 3
+          },
+          {
+            "wall": "south",
+            "floor": 2,
+            "position": 7
+          },
+          {
+            "wall": "south",
+            "floor": 2,
+            "position": 10
+          },
+          {
+            "wall": "east",
+            "floor": 2,
+            "position": 2
+          },
+          {
+            "wall": "east",
+            "floor": 2,
+            "position": 5
+          },
+          {
+            "wall": "west",
+            "floor": 2,
+            "position": 2
+          },
+          {
+            "wall": "west",
+            "floor": 2,
+            "position": 5
+          }
+        ],
+        "roof": "gable"
+      },
+      "construction_y_range": [
+        62,
+        83
+      ]
+    },
+    {
+      "type": "Bakery",
+      "district": "commercial",
+      "purpose": "Trade local goods",
+      "floors": 1,
+      "size": [
+        8,
+        10,
+        12
+      ],
+      "id": "B002",
+      "origin": [
+        129,
+        66,
+        -51
+      ],
+      "foundation": "plinth",
+      "max_corner": [
+        136,
+        75,
+        -40
+      ],
+      "facing": "north",
+      "entrance": [
+        133,
+        66,
+        -51
+      ],
+      "access": [
+        133,
+        66,
+        -52
+      ],
+      "area": 96,
+      "architecture": {
+        "name": "b002",
+        "purpose": "Bakery - Trade local goods",
+        "size": {
+          "width": 8,
+          "depth": 12
+        },
+        "floors": [
+          {
+            "rooms": [
+              "bakery shop",
+              "oven room"
+            ],
+            "height": 4
+          }
+        ],
+        "door": {
+          "wall": "north",
+          "position": 4
+        },
+        "windows": [
+          {
+            "wall": "north",
+            "floor": 1,
+            "position": 2
+          },
+          {
+            "wall": "south",
+            "floor": 1,
+            "position": 3
+          },
+          {
+            "wall": "east",
+            "floor": 1,
+            "position": 3
+          },
+          {
+            "wall": "east",
+            "floor": 1,
+            "position": 6
+          },
+          {
+            "wall": "east",
+            "floor": 1,
+            "position": 9
+          },
+          {
+            "wall": "west",
+            "floor": 1,
+            "position": 3
+          },
+          {
+            "wall": "west",
+            "floor": 1,
+            "position": 6
+          },
+          {
+            "wall": "west",
+            "floor": 1,
+            "position": 9
+          }
+        ],
+        "roof": "gable"
+      },
+      "construction_y_range": [
+        62,
+        77
+      ]
+    },
+    {
+      "type": "Tinker workshop",
+      "district": "workshop",
+      "purpose": "Produce and repair goods",
+      "floors": 1,
+      "size": [
+        11,
+        10,
+        8
+      ],
+      "id": "B003",
+      "origin": [
+        141,
+        66,
+        -39
+      ],
+      "foundation": "plinth",
+      "max_corner": [
+        151,
+        75,
+        -32
+      ],
+      "facing": "west",
+      "entrance": [
+        141,
+        66,
+        -35
+      ],
+      "access": [
+        140,
+        66,
+        -35
+      ],
+      "area": 88,
+      "architecture": {
+        "name": "b003",
+        "purpose": "Tinker workshop - Produce and repair goods",
+        "size": {
+          "width": 11,
+          "depth": 8
+        },
+        "floors": [
+          {
+            "rooms": [
+              "workshop"
+            ],
+            "height": 4
+          }
+        ],
+        "door": {
+          "wall": "west",
+          "position": 4
+        },
+        "windows": [
+          {
+            "wall": "north",
+            "floor": 1,
+            "position": 2
+          },
+          {
+            "wall": "north",
+            "floor": 1,
+            "position": 5
+          },
+          {
+            "wall": "south",
+            "floor": 1,
+            "position": 2
+          },
+          {
+            "wall": "south",
+            "floor": 1,
+            "position": 5
+          },
+          {
+            "wall": "east",
+            "floor": 1,
+            "position": 3
+          },
+          {
+            "wall": "west",
+            "floor": 1,
+            "position": 2
+          }
+        ],
+        "roof": "gable"
+      },
+      "construction_y_range": [
+        62,
+        77
+      ]
+    },
+    {
+      "type": "Herb garden",
+      "district": "supply",
+      "purpose": "Supply the settlement",
+      "floors": 1,
+      "size": [
+        6,
+        9,
+        10
+      ],
+      "id": "B004",
+      "origin": [
+        121,
+        65,
+        -51
+      ],
+      "foundation": "plinth",
+      "max_corner": [
+        126,
+        73,
+        -42
+      ],
+      "facing": "north",
+      "entrance": [
+        124,
+        65,
+        -51
+      ],
+      "access": [
+        124,
+        65,
+        -52
+      ],
+      "area": 60,
+      "architecture": {
+        "name": "b004",
+        "purpose": "Herb garden - Supply the settlement",
+        "size": {
+          "width": 6,
+          "depth": 10
+        },
+        "floors": [
+          {
+            "rooms": [
+              "potting shed",
+              "seed store"
+            ],
+            "height": 4
+          }
+        ],
+        "door": {
+          "wall": "north",
+          "position": 3
+        },
+        "windows": [
+          {
+            "wall": "south",
+            "floor": 1,
+            "position": 3
+          },
+          {
+            "wall": "east",
+            "floor": 1,
+            "position": 2
+          },
+          {
+            "wall": "east",
+            "floor": 1,
+            "position": 5
+          },
+          {
+            "wall": "west",
+            "floor": 1,
+            "position": 2
+          },
+          {
+            "wall": "west",
+            "floor": 1,
+            "position": 5
+          }
+        ],
+        "roof": "gable"
+      },
+      "construction_y_range": [
+        61,
+        75
+      ]
+    },
+    {
+      "type": "Gabled cottage",
+      "district": "housing",
+      "purpose": "House residents",
+      "floors": 2,
+      "size": [
+        7,
+        14,
+        9
+      ],
+      "id": "B005",
+      "origin": [
+        141,
+        66,
+        -63
+      ],
+      "foundation": "plinth",
+      "max_corner": [
+        147,
+        79,
+        -55
+      ],
+      "facing": "south",
+      "entrance": [
+        144,
+        66,
+        -55
+      ],
+      "access": [
+        144,
+        66,
+        -54
+      ],
+      "area": 63,
+      "architecture": {
+        "name": "b005",
+        "purpose": "Gabled cottage - House residents",
+        "size": {
+          "width": 7,
+          "depth": 9
+        },
+        "floors": [
+          {
+            "rooms": [
+              "kitchen",
+              "living room"
+            ],
+            "height": 4
+          },
+          {
+            "rooms": [
+              "bedroom"
+            ],
+            "height": 3
+          }
+        ],
+        "door": {
+          "wall": "south",
+          "position": 3
+        },
+        "windows": [
+          {
+            "wall": "north",
+            "floor": 1,
+            "position": 3
+          },
+          {
+            "wall": "east",
+            "floor": 1,
+            "position": 3
+          },
+          {
+            "wall": "east",
+            "floor": 1,
+            "position": 6
+          },
+          {
+            "wall": "west",
+            "floor": 1,
+            "position": 3
+          },
+          {
+            "wall": "west",
+            "floor": 1,
+            "position": 6
+          },
+          {
+            "wall": "north",
+            "floor": 2,
+            "position": 3
+          },
+          {
+            "wall": "south",
+            "floor": 2,
+            "position": 3
+          },
+          {
+            "wall": "east",
+            "floor": 2,
+            "position": 3
+          },
+          {
+            "wall": "east",
+            "floor": 2,
+            "position": 6
+          },
+          {
+            "wall": "west",
+            "floor": 2,
+            "position": 3
+          },
+          {
+            "wall": "west",
+            "floor": 2,
+            "position": 6
+          }
+        ],
+        "roof": "gable"
+      },
+      "construction_y_range": [
+        62,
+        81
+      ]
+    },
+    {
+      "type": "Mill house",
+      "district": "housing",
+      "purpose": "House residents",
+      "floors": 2,
+      "size": [
+        10,
+        14,
+        7
+      ],
+      "id": "B006",
+      "origin": [
+        121,
+        65,
+        -59
+      ],
+      "foundation": "plinth",
+      "max_corner": [
+        130,
+        78,
+        -53
+      ],
+      "facing": "south",
+      "entrance": [
+        126,
+        65,
+        -53
+      ],
+      "access": [
+        126,
+        65,
+        -52
+      ],
+      "area": 70,
+      "architecture": {
+        "name": "b006",
+        "purpose": "Mill house - House residents",
+        "size": {
+          "width": 10,
+          "depth": 7
+        },
+        "floors": [
+          {
+            "rooms": [
+              "mill room",
+              "kitchen"
+            ],
+            "height": 4
+          },
+          {
+            "rooms": [
+              "bedrooms"
+            ],
+            "height": 3
+          }
+        ],
+        "door": {
+          "wall": "south",
+          "position": 5
+        },
+        "windows": [
+          {
+            "wall": "north",
+            "floor": 1,
+            "position": 2
+          },
+          {
+            "wall": "north",
+            "floor": 1,
+            "position": 5
+          },
+          {
+            "wall": "south",
+            "floor": 1,
+            "position": 3
+          },
+          {
+            "wall": "south",
+            "floor": 1,
+            "position": 7
+          },
+          {
+            "wall": "east",
+            "floor": 1,
+            "position": 3
+          },
+          {
+            "wall": "west",
+            "floor": 1,
+            "position": 3
+          },
+          {
+            "wall": "north",
+            "floor": 2,
+            "position": 2
+          },
+          {
+            "wall": "north",
+            "floor": 2,
+            "position": 5
+          },
+          {
+            "wall": "south",
+            "floor": 2,
+            "position": 2
+          },
+          {
+            "wall": "south",
+            "floor": 2,
+            "position": 5
+          },
+          {
+            "wall": "east",
+            "floor": 2,
+            "position": 3
+          },
+          {
+            "wall": "west",
+            "floor": 2,
+            "position": 3
+          }
+        ],
+        "roof": "gable"
+      },
+      "construction_y_range": [
+        61,
+        80
+      ]
+    },
+    {
+      "type": "Gabled cottage",
+      "district": "housing",
+      "purpose": "House residents",
+      "floors": 2,
+      "size": [
+        6,
+        13,
+        8
+      ],
+      "id": "B007",
+      "origin": [
+        157,
+        66,
+        -51
+      ],
+      "foundation": "plinth",
+      "max_corner": [
+        162,
+        78,
+        -44
+      ],
+      "facing": "north",
+      "entrance": [
+        160,
+        66,
+        -51
+      ],
+      "access": [
+        160,
+        66,
+        -52
+      ],
+      "area": 48,
+      "architecture": {
+        "name": "b007",
+        "purpose": "Gabled cottage - House residents",
+        "size": {
+          "width": 6,
+          "depth": 8
+        },
+        "floors": [
+          {
+            "rooms": [
+              "kitchen",
+              "living room"
+            ],
+            "height": 4
+          },
+          {
+            "rooms": [
+              "bedroom"
+            ],
+            "height": 3
+          }
+        ],
+        "door": {
+          "wall": "north",
+          "position": 3
+        },
+        "windows": [
+          {
+            "wall": "south",
+            "floor": 1,
+            "position": 3
+          },
+          {
+            "wall": "east",
+            "floor": 1,
+            "position": 3
+          },
+          {
+            "wall": "west",
+            "floor": 1,
+            "position": 3
+          },
+          {
+            "wall": "north",
+            "floor": 2,
+            "position": 3
+          },
+          {
+            "wall": "south",
+            "floor": 2,
+            "position": 3
+          },
+          {
+            "wall": "east",
+            "floor": 2,
+            "position": 3
+          },
+          {
+            "wall": "west",
+            "floor": 2,
+            "position": 3
+          }
+        ],
+        "roof": "gable"
+      },
+      "construction_y_range": [
+        62,
+        80
+      ]
+    },
+    {
+      "type": "Mill house",
+      "district": "housing",
+      "purpose": "House residents",
+      "floors": 2,
+      "size": [
+        9,
+        15,
+        9
+      ],
+      "id": "B008",
+      "origin": [
+        109,
+        65,
+        -51
+      ],
+      "foundation": "plinth",
+      "max_corner": [
+        117,
+        79,
+        -43
+      ],
+      "facing": "north",
+      "entrance": [
+        113,
+        65,
+        -51
+      ],
+      "access": [
+        113,
+        65,
+        -52
+      ],
+      "area": 81,
+      "architecture": {
+        "name": "b008",
+        "purpose": "Mill house - House residents",
+        "size": {
+          "width": 9,
+          "depth": 9
+        },
+        "floors": [
+          {
+            "rooms": [
+              "mill room",
+              "kitchen"
+            ],
+            "height": 4
+          },
+          {
+            "rooms": [
+              "bedrooms"
+            ],
+            "height": 3
+          }
+        ],
+        "door": {
+          "wall": "north",
+          "position": 4
+        },
+        "windows": [
+          {
+            "wall": "north",
+            "floor": 1,
+            "position": 2
+          },
+          {
+            "wall": "north",
+            "floor": 1,
+            "position": 6
+          },
+          {
+            "wall": "south",
+            "floor": 1,
+            "position": 3
+          },
+          {
+            "wall": "south",
+            "floor": 1,
+            "position": 6
+          },
+          {
+            "wall": "east",
+            "floor": 1,
+            "position": 3
+          },
+          {
+            "wall": "east",
+            "floor": 1,
+            "position": 6
+          },
+          {
+            "wall": "west",
+            "floor": 1,
+            "position": 3
+          },
+          {
+            "wall": "west",
+            "floor": 1,
+            "position": 6
+          },
+          {
+            "wall": "north",
+            "floor": 2,
+            "position": 3
+          },
+          {
+            "wall": "north",
+            "floor": 2,
+            "position": 6
+          },
+          {
+            "wall": "south",
+            "floor": 2,
+            "position": 3
+          },
+          {
+            "wall": "south",
+            "floor": 2,
+            "position": 6
+          },
+          {
+            "wall": "east",
+            "floor": 2,
+            "position": 3
+          },
+          {
+            "wall": "east",
+            "floor": 2,
+            "position": 6
+          },
+          {
+            "wall": "west",
+            "floor": 2,
+            "position": 3
+          },
+          {
+            "wall": "west",
+            "floor": 2,
+            "position": 6
+          }
+        ],
+        "roof": "gable"
+      },
+      "construction_y_range": [
+        61,
+        81
+      ]
+    },
+    {
+      "type": "Gabled cottage",
+      "district": "housing",
+      "purpose": "House residents",
+      "floors": 2,
+      "size": [
+        5,
+        13,
+        7
+      ],
+      "id": "B009",
+      "origin": [
+        149,
+        66,
+        -59
+      ],
+      "foundation": "plinth",
+      "max_corner": [
+        153,
+        78,
+        -53
+      ],
+      "facing": "south",
+      "entrance": [
+        151,
+        66,
+        -53
+      ],
+      "access": [
+        151,
+        66,
+        -52
+      ],
+      "area": 35,
+      "architecture": {
+        "name": "b009",
+        "purpose": "Gabled cottage - House residents",
+        "size": {
+          "width": 5,
+          "depth": 7
+        },
+        "floors": [
+          {
+            "rooms": [
+              "kitchen",
+              "living room"
+            ],
+            "height": 4
+          },
+          {
+            "rooms": [
+              "bedroom"
+            ],
+            "height": 3
+          }
+        ],
+        "door": {
+          "wall": "south",
+          "position": 2
+        },
+        "windows": [
+          {
+            "wall": "north",
+            "floor": 1,
+            "position": 2
+          },
+          {
+            "wall": "east",
+            "floor": 1,
+            "position": 3
+          },
+          {
+            "wall": "west",
+            "floor": 1,
+            "position": 3
+          },
+          {
+            "wall": "north",
+            "floor": 2,
+            "position": 2
+          },
+          {
+            "wall": "south",
+            "floor": 2,
+            "position": 2
+          },
+          {
+            "wall": "east",
+            "floor": 2,
+            "position": 3
+          },
+          {
+            "wall": "west",
+            "floor": 2,
+            "position": 3
+          }
+        ],
+        "roof": "gable"
+      },
+      "construction_y_range": [
+        62,
+        80
+      ]
+    },
+    {
+      "type": "Mill house",
+      "district": "housing",
+      "purpose": "House residents",
+      "floors": 2,
+      "size": [
+        8,
+        14,
+        8
+      ],
+      "id": "B010",
+      "origin": [
+        129,
+        66,
+        -35
+      ],
+      "foundation": "plinth",
+      "max_corner": [
+        136,
+        79,
+        -28
+      ],
+      "facing": "north",
+      "entrance": [
+        133,
+        66,
+        -35
+      ],
+      "access": [
+        133,
+        66,
+        -36
+      ],
+      "area": 64,
+      "architecture": {
+        "name": "b010",
+        "purpose": "Mill house - House residents",
+        "size": {
+          "width": 8,
+          "depth": 8
+        },
+        "floors": [
+          {
+            "rooms": [
+              "mill room",
+              "kitchen"
+            ],
+            "height": 4
+          },
+          {
+            "rooms": [
+              "bedrooms"
+            ],
+            "height": 3
+          }
+        ],
+        "door": {
+          "wall": "north",
+          "position": 4
+        },
+        "windows": [
+          {
+            "wall": "north",
+            "floor": 1,
+            "position": 2
+          },
+          {
+            "wall": "south",
+            "floor": 1,
+            "position": 3
+          },
+          {
+            "wall": "east",
+            "floor": 1,
+            "position": 3
+          },
+          {
+            "wall": "west",
+            "floor": 1,
+            "position": 3
+          },
+          {
+            "wall": "north",
+            "floor": 2,
+            "position": 3
+          },
+          {
+            "wall": "south",
+            "floor": 2,
+            "position": 3
+          },
+          {
+            "wall": "east",
+            "floor": 2,
+            "position": 3
+          },
+          {
+            "wall": "west",
+            "floor": 2,
+            "position": 3
+          }
+        ],
+        "roof": "gable"
+      },
+      "construction_y_range": [
+        62,
+        81
+      ]
+    },
+    {
+      "type": "Gabled cottage",
+      "district": "housing",
+      "purpose": "House residents",
+      "floors": 2,
+      "size": [
+        7,
+        14,
+        8
+      ],
+      "id": "B011",
+      "origin": [
+        121,
+        65,
+        -39
+      ],
+      "foundation": "plinth",
+      "max_corner": [
+        127,
+        78,
+        -32
+      ],
+      "facing": "east",
+      "entrance": [
+        127,
+        65,
+        -35
+      ],
+      "access": [
+        128,
+        65,
+        -35
+      ],
+      "area": 56,
+      "architecture": {
+        "name": "b011",
+        "purpose": "Gabled cottage - House residents",
+        "size": {
+          "width": 7,
+          "depth": 8
+        },
+        "floors": [
+          {
+            "rooms": [
+              "kitchen",
+              "living room"
+            ],
+            "height": 4
+          },
+          {
+            "rooms": [
+              "bedroom"
+            ],
+            "height": 3
+          }
+        ],
+        "door": {
+          "wall": "east",
+          "position": 4
+        },
+        "windows": [
+          {
+            "wall": "north",
+            "floor": 1,
+            "position": 3
+          },
+          {
+            "wall": "south",
+            "floor": 1,
+            "position": 3
+          },
+          {
+            "wall": "east",
+            "floor": 1,
+            "position": 2
+          },
+          {
+            "wall": "west",
+            "floor": 1,
+            "position": 3
+          },
+          {
+            "wall": "north",
+            "floor": 2,
+            "position": 3
+          },
+          {
+            "wall": "south",
+            "floor": 2,
+            "position": 3
+          },
+          {
+            "wall": "east",
+            "floor": 2,
+            "position": 3
+          },
+          {
+            "wall": "west",
+            "floor": 2,
+            "position": 3
+          }
+        ],
+        "roof": "gable"
+      },
+      "construction_y_range": [
+        61,
+        80
+      ]
+    },
+    {
+      "type": "Mill house",
+      "district": "housing",
+      "purpose": "House residents",
+      "floors": 2,
+      "size": [
+        6,
+        13,
+        11
+      ],
+      "id": "B012",
+      "origin": [
+        141,
+        66,
+        -27
+      ],
+      "foundation": "plinth",
+      "max_corner": [
+        146,
+        78,
+        -17
+      ],
+      "facing": "north",
+      "entrance": [
+        144,
+        66,
+        -27
+      ],
+      "access": [
+        144,
+        66,
+        -28
+      ],
+      "area": 66,
+      "architecture": {
+        "name": "b012",
+        "purpose": "Mill house - House residents",
+        "size": {
+          "width": 6,
+          "depth": 11
+        },
+        "floors": [
+          {
+            "rooms": [
+              "mill room",
+              "kitchen"
+            ],
+            "height": 4
+          },
+          {
+            "rooms": [
+              "bedrooms"
+            ],
+            "height": 3
+          }
+        ],
+        "door": {
+          "wall": "north",
+          "position": 3
+        },
+        "windows": [
+          {
+            "wall": "south",
+            "floor": 1,
+            "position": 3
+          },
+          {
+            "wall": "east",
+            "floor": 1,
+            "position": 2
+          },
+          {
+            "wall": "east",
+            "floor": 1,
+            "position": 5
+          },
+          {
+            "wall": "west",
+            "floor": 1,
+            "position": 2
+          },
+          {
+            "wall": "west",
+            "floor": 1,
+            "position": 5
+          },
+          {
+            "wall": "north",
+            "floor": 2,
+            "position": 3
+          },
+          {
+            "wall": "south",
+            "floor": 2,
+            "position": 3
+          },
+          {
+            "wall": "east",
+            "floor": 2,
+            "position": 2
+          },
+          {
+            "wall": "east",
+            "floor": 2,
+            "position": 5
+          },
+          {
+            "wall": "west",
+            "floor": 2,
+            "position": 2
+          },
+          {
+            "wall": "west",
+            "floor": 2,
+            "position": 5
+          }
+        ],
+        "roof": "gable"
+      },
+      "construction_y_range": [
+        62,
+        80
+      ]
+    },
+    {
+      "type": "Gabled cottage",
+      "district": "housing",
+      "purpose": "House residents",
+      "floors": 2,
+      "size": [
+        10,
+        15,
+        9
+      ],
+      "id": "B013",
+      "origin": [
+        153,
+        66,
+        -39
+      ],
+      "foundation": "plinth",
+      "max_corner": [
+        162,
+        80,
+        -31
+      ],
+      "facing": "west",
+      "entrance": [
+        153,
+        66,
+        -35
+      ],
+      "access": [
+        152,
+        66,
+        -35
+      ],
+      "area": 90,
+      "architecture": {
+        "name": "b013",
+        "purpose": "Gabled cottage - House residents",
+        "size": {
+          "width": 10,
+          "depth": 9
+        },
+        "floors": [
+          {
+            "rooms": [
+              "kitchen",
+              "living room"
+            ],
+            "height": 4
+          },
+          {
+            "rooms": [
+              "bedroom"
+            ],
+            "height": 3
+          }
+        ],
+        "door": {
+          "wall": "west",
+          "position": 4
+        },
+        "windows": [
+          {
+            "wall": "north",
+            "floor": 1,
+            "position": 2
+          },
+          {
+            "wall": "north",
+            "floor": 1,
+            "position": 5
+          },
+          {
+            "wall": "south",
+            "floor": 1,
+            "position": 2
+          },
+          {
+            "wall": "south",
+            "floor": 1,
+            "position": 5
+          },
+          {
+            "wall": "east",
+            "floor": 1,
+            "position": 3
+          },
+          {
+            "wall": "east",
+            "floor": 1,
+            "position": 6
+          },
+          {
+            "wall": "west",
+            "floor": 1,
+            "position": 2
+          },
+          {
+            "wall": "west",
+            "floor": 1,
+            "position": 6
+          },
+          {
+            "wall": "north",
+            "floor": 2,
+            "position": 2
+          },
+          {
+            "wall": "north",
+            "floor": 2,
+            "position": 5
+          },
+          {
+            "wall": "south",
+            "floor": 2,
+            "position": 2
+          },
+          {
+            "wall": "south",
+            "floor": 2,
+            "position": 5
+          },
+          {
+            "wall": "east",
+            "floor": 2,
+            "position": 3
+          },
+          {
+            "wall": "east",
+            "floor": 2,
+            "position": 6
+          },
+          {
+            "wall": "west",
+            "floor": 2,
+            "position": 3
+          },
+          {
+            "wall": "west",
+            "floor": 2,
+            "position": 6
+          }
+        ],
+        "roof": "gable"
+      },
+      "construction_y_range": [
+        62,
+        82
+      ]
+    }
+  ],
+  "building_count": 13,
+  "road_network": {
+    "id": "R001",
+    "width": 1,
+    "connects": [
+      "B001",
+      "B002",
+      "B003",
+      "B004",
+      "B005",
+      "B006",
+      "B007",
+      "B008",
+      "B009",
+      "B010",
+      "B011",
+      "B012",
+      "B013"
+    ]
+  },
+  "districts": {
+    "civic": [
+      "B001"
+    ],
+    "commercial": [
+      "B002"
+    ],
+    "housing": [
+      "B005",
+      "B006",
+      "B007",
+      "B008",
+      "B009",
+      "B010",
+      "B011",
+      "B012",
+      "B013"
+    ],
+    "supply": [
+      "B004"
+    ],
+    "workshop": [
+      "B003"
+    ]
+  },
+  "roads": [
+    {
+      "position": [
+        113,
+        65,
+        -52
+      ],
+      "kind": "path"
+    },
+    {
+      "position": [
+        114,
+        65,
+        -52
+      ],
+      "kind": "path"
+    },
+    {
+      "position": [
+        115,
+        65,
+        -52
+      ],
+      "kind": "path"
+    },
+    {
+      "position": [
+        116,
+        65,
+        -52
+      ],
+      "kind": "path"
+    },
+    {
+      "position": [
+        117,
+        65,
+        -52
+      ],
+      "kind": "path"
+    },
+    {
+      "position": [
+        118,
+        65,
+        -52
+      ],
+      "kind": "path"
+    },
+    {
+      "position": [
+        119,
+        65,
+        -52
+      ],
+      "kind": "path"
+    },
+    {
+      "position": [
+        120,
+        65,
+        -52
+      ],
+      "kind": "path"
+    },
+    {
+      "position": [
+        121,
+        65,
+        -52
+      ],
+      "kind": "path"
+    },
+    {
+      "position": [
+        122,
+        65,
+        -52
+      ],
+      "kind": "path"
+    },
+    {
+      "position": [
+        123,
+        65,
+        -52
+      ],
+      "kind": "path"
+    },
+    {
+      "position": [
+        124,
+        65,
+        -52
+      ],
+      "kind": "path"
+    },
+    {
+      "position": [
+        125,
+        65,
+        -52
+      ],
+      "kind": "path"
+    },
+    {
+      "position": [
+        126,
+        65,
+        -52
+      ],
+      "kind": "path"
+    },
+    {
+      "position": [
+        127,
+        65,
+        -52
+      ],
+      "kind": "path"
+    },
+    {
+      "position": [
+        128,
+        65,
+        -52
+      ],
+      "kind": "path"
+    },
+    {
+      "position": [
+        128,
+        65,
+        -36
+      ],
+      "kind": "path"
+    },
+    {
+      "position": [
+        128,
+        65,
+        -35
+      ],
+      "kind": "path"
+    },
+    {
+      "position": [
+        129,
+        65,
+        -52
+      ],
+      "kind": "path"
+    },
+    {
+      "position": [
+        129,
+        65,
+        -36
+      ],
+      "kind": "path"
+    },
+    {
+      "position": [
+        130,
+        65,
+        -52
+      ],
+      "kind": "path"
+    },
+    {
+      "position": [
+        130,
+        65,
+        -36
+      ],
+      "kind": "path"
+    },
+    {
+      "position": [
+        131,
+        65,
+        -52
+      ],
+      "kind": "path"
+    },
+    {
+      "position": [
+        131,
+        65,
+        -36
+      ],
+      "kind": "path"
+    },
+    {
+      "position": [
+        132,
+        66,
+        -52
+      ],
+      "kind": "path"
+    },
+    {
+      "position": [
+        132,
+        66,
+        -36
+      ],
+      "kind": "path"
+    },
+    {
+      "position": [
+        133,
+        66,
+        -52
+      ],
+      "kind": "path"
+    },
+    {
+      "position": [
+        133,
+        66,
+        -36
+      ],
+      "kind": "path"
+    },
+    {
+      "position": [
+        134,
+        66,
+        -52
+      ],
+      "kind": "path"
+    },
+    {
+      "position": [
+        134,
+        66,
+        -36
+      ],
+      "kind": "path"
+    },
+    {
+      "position": [
+        135,
+        66,
+        -52
+      ],
+      "kind": "path"
+    },
+    {
+      "position": [
+        135,
+        66,
+        -36
+      ],
+      "kind": "path"
+    },
+    {
+      "position": [
+        136,
+        66,
+        -52
+      ],
+      "kind": "path"
+    },
+    {
+      "position": [
+        136,
+        66,
+        -36
+      ],
+      "kind": "path"
+    },
+    {
+      "position": [
+        137,
+        66,
+        -52
+      ],
+      "kind": "boardwalk"
+    },
+    {
+      "position": [
+        137,
+        66,
+        -36
+      ],
+      "kind": "boardwalk"
+    },
+    {
+      "position": [
+        138,
+        66,
+        -52
+      ],
+      "kind": "boardwalk"
+    },
+    {
+      "position": [
+        138,
+        66,
+        -36
+      ],
+      "kind": "boardwalk"
+    },
+    {
+      "position": [
+        139,
+        66,
+        -52
+      ],
+      "kind": "boardwalk"
+    },
+    {
+      "position": [
+        139,
+        66,
+        -36
+      ],
+      "kind": "boardwalk"
+    },
+    {
+      "position": [
+        140,
+        66,
+        -52
+      ],
+      "kind": "boardwalk"
+    },
+    {
+      "position": [
+        140,
+        66,
+        -51
+      ],
+      "kind": "boardwalk"
+    },
+    {
+      "position": [
+        140,
+        66,
+        -50
+      ],
+      "kind": "boardwalk"
+    },
+    {
+      "position": [
+        140,
+        66,
+        -49
+      ],
+      "kind": "boardwalk"
+    },
+    {
+      "position": [
+        140,
+        66,
+        -48
+      ],
+      "kind": "boardwalk"
+    },
+    {
+      "position": [
+        140,
+        66,
+        -47
+      ],
+      "kind": "boardwalk"
+    },
+    {
+      "position": [
+        140,
+        66,
+        -46
+      ],
+      "kind": "boardwalk"
+    },
+    {
+      "position": [
+        140,
+        66,
+        -45
+      ],
+      "kind": "boardwalk"
+    },
+    {
+      "position": [
+        140,
+        66,
+        -44
+      ],
+      "kind": "boardwalk"
+    },
+    {
+      "position": [
+        140,
+        66,
+        -43
+      ],
+      "kind": "boardwalk"
+    },
+    {
+      "position": [
+        140,
+        66,
+        -42
+      ],
+      "kind": "boardwalk"
+    },
+    {
+      "position": [
+        140,
+        66,
+        -41
+      ],
+      "kind": "boardwalk"
+    },
+    {
+      "position": [
+        140,
+        66,
+        -40
+      ],
+      "kind": "boardwalk"
+    },
+    {
+      "position": [
+        140,
+        66,
+        -39
+      ],
+      "kind": "boardwalk"
+    },
+    {
+      "position": [
+        140,
+        66,
+        -38
+      ],
+      "kind": "boardwalk"
+    },
+    {
+      "position": [
+        140,
+        66,
+        -37
+      ],
+      "kind": "boardwalk"
+    },
+    {
+      "position": [
+        140,
+        66,
+        -36
+      ],
+      "kind": "boardwalk"
+    },
+    {
+      "position": [
+        140,
+        66,
+        -35
+      ],
+      "kind": "boardwalk"
+    },
+    {
+      "position": [
+        140,
+        66,
+        -34
+      ],
+      "kind": "boardwalk"
+    },
+    {
+      "position": [
+        140,
+        66,
+        -33
+      ],
+      "kind": "boardwalk"
+    },
+    {
+      "position": [
+        140,
+        66,
+        -32
+      ],
+      "kind": "boardwalk"
+    },
+    {
+      "position": [
+        140,
+        66,
+        -31
+      ],
+      "kind": "boardwalk"
+    },
+    {
+      "position": [
+        141,
+        66,
+        -52
+      ],
+      "kind": "path"
+    },
+    {
+      "position": [
+        141,
+        66,
+        -31
+      ],
+      "kind": "path"
+    },
+    {
+      "position": [
+        142,
+        66,
+        -52
+      ],
+      "kind": "path"
+    },
+    {
+      "position": [
+        142,
+        66,
+        -31
+      ],
+      "kind": "path"
+    },
+    {
+      "position": [
+        143,
+        66,
+        -52
+      ],
+      "kind": "path"
+    },
+    {
+      "position": [
+        143,
+        66,
+        -31
+      ],
+      "kind": "path"
+    },
+    {
+      "position": [
+        144,
+        66,
+        -54
+      ],
+      "kind": "path"
+    },
+    {
+      "position": [
+        144,
+        66,
+        -53
+      ],
+      "kind": "path"
+    },
+    {
+      "position": [
+        144,
+        66,
+        -52
+      ],
+      "kind": "path"
+    },
+    {
+      "position": [
+        144,
+        66,
+        -31
+      ],
+      "kind": "path"
+    },
+    {
+      "position": [
+        144,
+        66,
+        -30
+      ],
+      "kind": "path"
+    },
+    {
+      "position": [
+        144,
+        66,
+        -29
+      ],
+      "kind": "path"
+    },
+    {
+      "position": [
+        144,
+        66,
+        -28
+      ],
+      "kind": "path"
+    },
+    {
+      "position": [
+        145,
+        66,
+        -52
+      ],
+      "kind": "path"
+    },
+    {
+      "position": [
+        145,
+        66,
+        -31
+      ],
+      "kind": "path"
+    },
+    {
+      "position": [
+        146,
+        66,
+        -52
+      ],
+      "kind": "path"
+    },
+    {
+      "position": [
+        146,
+        66,
+        -31
+      ],
+      "kind": "path"
+    },
+    {
+      "position": [
+        147,
+        66,
+        -52
+      ],
+      "kind": "path"
+    },
+    {
+      "position": [
+        147,
+        66,
+        -31
+      ],
+      "kind": "path"
+    },
+    {
+      "position": [
+        148,
+        66,
+        -52
+      ],
+      "kind": "path"
+    },
+    {
+      "position": [
+        148,
+        66,
+        -31
+      ],
+      "kind": "path"
+    },
+    {
+      "position": [
+        149,
+        66,
+        -52
+      ],
+      "kind": "path"
+    },
+    {
+      "position": [
+        149,
+        66,
+        -31
+      ],
+      "kind": "path"
+    },
+    {
+      "position": [
+        150,
+        66,
+        -52
+      ],
+      "kind": "path"
+    },
+    {
+      "position": [
+        150,
+        66,
+        -31
+      ],
+      "kind": "path"
+    },
+    {
+      "position": [
+        151,
+        66,
+        -52
+      ],
+      "kind": "path"
+    },
+    {
+      "position": [
+        151,
+        66,
+        -31
+      ],
+      "kind": "path"
+    },
+    {
+      "position": [
+        152,
+        66,
+        -52
+      ],
+      "kind": "path"
+    },
+    {
+      "position": [
+        152,
+        66,
+        -35
+      ],
+      "kind": "path"
+    },
+    {
+      "position": [
+        152,
+        66,
+        -34
+      ],
+      "kind": "path"
+    },
+    {
+      "position": [
+        152,
+        66,
+        -33
+      ],
+      "kind": "path"
+    },
+    {
+      "position": [
+        152,
+        66,
+        -32
+      ],
+      "kind": "path"
+    },
+    {
+      "position": [
+        152,
+        66,
+        -31
+      ],
+      "kind": "path"
+    },
+    {
+      "position": [
+        153,
+        66,
+        -52
+      ],
+      "kind": "path"
+    },
+    {
+      "position": [
+        154,
+        66,
+        -52
+      ],
+      "kind": "path"
+    },
+    {
+      "position": [
+        155,
+        66,
+        -52
+      ],
+      "kind": "path"
+    },
+    {
+      "position": [
+        156,
+        66,
+        -52
+      ],
+      "kind": "path"
+    },
+    {
+      "position": [
+        157,
+        66,
+        -52
+      ],
+      "kind": "path"
+    },
+    {
+      "position": [
+        158,
+        66,
+        -52
+      ],
+      "kind": "path"
+    },
+    {
+      "position": [
+        159,
+        66,
+        -52
+      ],
+      "kind": "path"
+    },
+    {
+      "position": [
+        160,
+        66,
+        -52
+      ],
+      "kind": "path"
+    }
+  ],
+  "validation": {
+    "errors": [],
+    "review": "approve"
+  },
+  "revision_history": [],
+  "decisions": [
+    {
+      "agent": "terrain",
+      "choice": 0,
+      "options": 3
+    },
+    {
+      "agent": "designer",
+      "building_count": 13
+    },
+    {
+      "agent": "zoning",
+      "choice": 0,
+      "options": 4
+    },
+    {
+      "agent": "zoning",
+      "choice": 0,
+      "options": 4
+    },
+    {
+      "agent": "zoning",
+      "choice": 0,
+      "options": 4
+    },
+    {
+      "agent": "zoning",
+      "choice": 0,
+      "options": 4
+    },
+    {
+      "agent": "zoning",
+      "choice": 0,
+      "options": 4
+    },
+    {
+      "agent": "zoning",
+      "choice": 0,
+      "options": 4
+    },
+    {
+      "agent": "zoning",
+      "choice": 0,
+      "options": 4
+    },
+    {
+      "agent": "zoning",
+      "choice": 0,
+      "options": 4
+    },
+    {
+      "agent": "zoning",
+      "choice": 0,
+      "options": 4
+    },
+    {
+      "agent": "zoning",
+      "choice": 0,
+      "options": 4
+    },
+    {
+      "agent": "zoning",
+      "choice": 0,
+      "options": 4
+    },
+    {
+      "agent": "zoning",
+      "choice": 0,
+      "options": 4
+    },
+    {
+      "agent": "zoning",
+      "choice": 0,
+      "options": 4
+    },
+    {
+      "agent": "infrastructure",
+      "choice": 0,
+      "options": 4
+    },
+    {
+      "agent": "infrastructure",
+      "choice": 0,
+      "options": 4
+    },
+    {
+      "agent": "infrastructure",
+      "choice": 0,
+      "options": 4
+    },
+    {
+      "agent": "infrastructure",
+      "choice": 0,
+      "options": 4
+    },
+    {
+      "agent": "infrastructure",
+      "choice": 0,
+      "options": 4
+    },
+    {
+      "agent": "infrastructure",
+      "choice": 0,
+      "options": 4
+    },
+    {
+      "agent": "infrastructure",
+      "choice": 0,
+      "options": 4
+    },
+    {
+      "agent": "infrastructure",
+      "choice": 0,
+      "options": 4
+    },
+    {
+      "agent": "infrastructure",
+      "choice": 0,
+      "options": 4
+    },
+    {
+      "agent": "infrastructure",
+      "choice": 0,
+      "options": 4
+    },
+    {
+      "agent": "infrastructure",
+      "choice": 0,
+      "options": 4
+    },
+    {
+      "agent": "infrastructure",
+      "choice": 0,
+      "options": 4
+    },
+    {
+      "agent": "infrastructure",
+      "choice": 0,
+      "options": 4
+    },
+    {
+      "agent": "critic",
+      "choice": 0,
+      "options": 2
+    }
+  ],
+  "backend": "rules",
+  "model_decisions": []
+}
