@@ -1,0 +1,40 @@
+{
+  "style": "radiator",
+  "provisional": true,
+  "roles": {
+    "stone_rough": {
+      "full": "minecraft:cobblestone"
+    },
+    "stone_trim": {
+      "full": "minecraft:red_sandstone"
+    },
+    "stone_dressed": {
+      "full": "minecraft:red_sandstone"
+    },
+    "frame": {
+      "log": "minecraft:acacia_log"
+    },
+    "frame_light": {
+      "log": "minecraft:stripped_acacia_log"
+    },
+    "floor": {
+      "full": "minecraft:acacia_planks"
+    },
+    "infill": {
+      "full": "minecraft:orange_terracotta"
+    },
+    "window": {
+      "pane": "minecraft:glass_pane"
+    },
+    "joinery": {
+      "full": "minecraft:acacia_planks",
+      "door": "minecraft:acacia_door",
+      "stairs": "minecraft:acacia_stairs"
+    },
+    "roof": {
+      "full": "minecraft:red_sandstone",
+      "stairs": "minecraft:red_sandstone_stairs",
+      "slab": "minecraft:red_sandstone_slab"
+    }
+  }
+}

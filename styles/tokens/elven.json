@@ -1,0 +1,40 @@
+{
+  "style": "elven",
+  "provisional": true,
+  "roles": {
+    "stone_rough": {
+      "full": "minecraft:cobblestone"
+    },
+    "stone_trim": {
+      "full": "minecraft:mossy_stone_bricks"
+    },
+    "stone_dressed": {
+      "full": "minecraft:mossy_stone_bricks"
+    },
+    "frame": {
+      "log": "minecraft:dark_oak_log"
+    },
+    "frame_light": {
+      "log": "minecraft:stripped_dark_oak_log"
+    },
+    "floor": {
+      "full": "minecraft:dark_oak_planks"
+    },
+    "infill": {
+      "full": "minecraft:moss_block"
+    },
+    "window": {
+      "pane": "minecraft:glass_pane"
+    },
+    "joinery": {
+      "full": "minecraft:dark_oak_planks",
+      "door": "minecraft:dark_oak_door",
+      "stairs": "minecraft:dark_oak_stairs"
+    },
+    "roof": {
+      "full": "minecraft:spruce_planks",
+      "stairs": "minecraft:spruce_stairs",
+      "slab": "minecraft:spruce_slab"
+    }
+  }
+}

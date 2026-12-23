@@ -1,0 +1,40 @@
+{
+  "style": "elsa",
+  "provisional": true,
+  "roles": {
+    "stone_rough": {
+      "full": "minecraft:cobblestone"
+    },
+    "stone_trim": {
+      "full": "minecraft:quartz_block"
+    },
+    "stone_dressed": {
+      "full": "minecraft:quartz_block"
+    },
+    "frame": {
+      "log": "minecraft:birch_log"
+    },
+    "frame_light": {
+      "log": "minecraft:stripped_birch_log"
+    },
+    "floor": {
+      "full": "minecraft:birch_planks"
+    },
+    "infill": {
+      "full": "minecraft:blue_ice"
+    },
+    "window": {
+      "pane": "minecraft:glass_pane"
+    },
+    "joinery": {
+      "full": "minecraft:birch_planks",
+      "door": "minecraft:birch_door",
+      "stairs": "minecraft:birch_stairs"
+    },
+    "roof": {
+      "full": "minecraft:quartz_block",
+      "stairs": "minecraft:quartz_stairs",
+      "slab": "minecraft:quartz_slab"
+    }
+  }
+}

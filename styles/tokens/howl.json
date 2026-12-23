@@ -1,0 +1,40 @@
+{
+  "style": "howl",
+  "provisional": true,
+  "roles": {
+    "stone_rough": {
+      "full": "minecraft:cobblestone"
+    },
+    "stone_trim": {
+      "full": "minecraft:bricks"
+    },
+    "stone_dressed": {
+      "full": "minecraft:bricks"
+    },
+    "frame": {
+      "log": "minecraft:oak_log"
+    },
+    "frame_light": {
+      "log": "minecraft:stripped_oak_log"
+    },
+    "floor": {
+      "full": "minecraft:oak_planks"
+    },
+    "infill": {
+      "full": "minecraft:white_terracotta"
+    },
+    "window": {
+      "pane": "minecraft:glass_pane"
+    },
+    "joinery": {
+      "full": "minecraft:oak_planks",
+      "door": "minecraft:oak_door",
+      "stairs": "minecraft:oak_stairs"
+    },
+    "roof": {
+      "full": "minecraft:bricks",
+      "stairs": "minecraft:brick_stairs",
+      "slab": "minecraft:brick_slab"
+    }
+  }
+}

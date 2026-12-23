@@ -1,0 +1,40 @@
+{
+  "style": "agrabah",
+  "provisional": true,
+  "roles": {
+    "stone_rough": {
+      "full": "minecraft:cobblestone"
+    },
+    "stone_trim": {
+      "full": "minecraft:cut_sandstone"
+    },
+    "stone_dressed": {
+      "full": "minecraft:cut_sandstone"
+    },
+    "frame": {
+      "log": "minecraft:jungle_log"
+    },
+    "frame_light": {
+      "log": "minecraft:stripped_jungle_log"
+    },
+    "floor": {
+      "full": "minecraft:jungle_planks"
+    },
+    "infill": {
+      "full": "minecraft:smooth_sandstone"
+    },
+    "window": {
+      "pane": "minecraft:glass_pane"
+    },
+    "joinery": {
+      "full": "minecraft:jungle_planks",
+      "door": "minecraft:jungle_door",
+      "stairs": "minecraft:jungle_stairs"
+    },
+    "roof": {
+      "full": "minecraft:sandstone",
+      "stairs": "minecraft:sandstone_stairs",
+      "slab": "minecraft:sandstone_slab"
+    }
+  }
+}

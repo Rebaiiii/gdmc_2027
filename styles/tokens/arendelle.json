@@ -1,0 +1,40 @@
+{
+  "style": "arendelle",
+  "provisional": true,
+  "roles": {
+    "stone_rough": {
+      "full": "minecraft:cobblestone"
+    },
+    "stone_trim": {
+      "full": "minecraft:stone_bricks"
+    },
+    "stone_dressed": {
+      "full": "minecraft:stone_bricks"
+    },
+    "frame": {
+      "log": "minecraft:spruce_log"
+    },
+    "frame_light": {
+      "log": "minecraft:stripped_spruce_log"
+    },
+    "floor": {
+      "full": "minecraft:spruce_planks"
+    },
+    "infill": {
+      "full": "minecraft:light_blue_terracotta"
+    },
+    "window": {
+      "pane": "minecraft:glass_pane"
+    },
+    "joinery": {
+      "full": "minecraft:spruce_planks",
+      "door": "minecraft:spruce_door",
+      "stairs": "minecraft:spruce_stairs"
+    },
+    "roof": {
+      "full": "minecraft:dark_oak_planks",
+      "stairs": "minecraft:dark_oak_stairs",
+      "slab": "minecraft:dark_oak_slab"
+    }
+  }
+}
